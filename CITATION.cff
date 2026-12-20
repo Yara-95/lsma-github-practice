@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "LSMA GitHub Practice: My First Analysis"
+authors:
+  - family-names: "AlHallak"
+    given-names: "Yara"
+version: "v1.0.0"
+date-released: "2026-12-20"
+url: "https://github.com/Yara-95/lsma-github-practice"
+license: "MIT"
