@@ -16,3 +16,5 @@ The script reads gene count data from `data/example_counts.csv` and sample group
 git clone [https://github.com/Yara-95/lsma-github-practice.git](https://github.com/Yara-95/lsma-github-practice.git)
 cd lsma-github-practice
 python python/summary.py
+
+- Positive `log2_fold_change` indicates higher expression in treated samples (`MYC`), while negative values indicate lower expression (`CDKN2A`).
